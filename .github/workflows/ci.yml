@@ -55,7 +55,7 @@ jobs:
           path: core-rs/target/release
       - run: chmod +x core-rs/target/release/invaradar_core
       # v8 and later publish only an immutable tag. @v7 still floats.
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python }}
           activate-environment: true
